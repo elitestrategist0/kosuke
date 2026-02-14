@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Happy Valentine’s Day Phumelele</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins;background:linear-gradient(135deg,#ffd1e8,#fff0f7);color:#7a0044;overflow-x:hidden}
+nav{position:fixed;top:12px;right:12px;z-index:10}
+nav a{margin:4px;padding:10px 14px;background:#ff8fb1;color:white;border-radius:999px;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.15)}
+section{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px;text-align:center;position:relative}
+.title{font-family:'Great Vibes',cursive;font-size:3.2rem}
+/* sparkles */
+.sparkle{position:absolute;inset:0;pointer-events:none}
+.sparkle span{position:absolute;animation:floatUp 8s linear infinite;opacity:.8}
+@keyframes floatUp{0%{transform:translateY(100vh) scale(.6)}100%{transform:translateY(-20vh) scale(1)}}
+/* envelope */
+.envelope-wrap{display:flex;flex-direction:column;gap:16px;align-items:center}
+.envelope{width:240px;height:150px;background:#ff8fb1;border-radius:10px;position:relative;box-shadow:0 20px 40px rgba(0,0,0,.2)}
+.envelope:before{content:"";position:absolute;left:0;right:0;top:0;border-left:120px solid transparent;border-right:120px solid transparent;border-bottom:75px solid #ffc0d9}
+.envelope:after{content:'💖';position:absolute;inset:0;display:grid;place-items:center;font-size:36px;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
+/* hearts ring */
+.heart{position:absolute;left:120px;top:75px;animation:fly 3s ease-out forwards}
+@keyframes fly{to{transform:translate(var(--x),var(--y));opacity:0}}
+/* type */
+.type{white-space:pre-wrap;max-width:760px;background:white;padding:24px;border-radius:18px;box-shadow:0 20px 40px rgba(0,0,0,.15);animation:fadeIn 1s both}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+/* slideshow */
+.slideshow img{max-width:320px;border-radius:22px;display:none;box-shadow:0 20px 40px rgba(0,0,0,.2)}
+.slideshow img.active{display:block}
+.btn{padding:10px 16px;border:0;border-radius:999px;background:#ff8fb1;color:white}
+.tulip{position:absolute;bottom:10%;left:50%;transform:translateX(-50%);}
+.stem{width:6px;height:0;background:#2e8b57;margin:0 auto;animation:grow 3s forwards}
+@keyframes grow{to{height:160px}}
+.petal{width:60px;height:80px;background:#ff4d88;border-radius:50% 50% 50% 50%;position:absolute;top:-70px;opacity:0;animation:bloom 3s forwards 2s}
+.petal.left{left:-40px;transform:rotate(-25deg)}
+.petal.right{right:-40px;transform:rotate(25deg)}
+.petal.center{left:-5px;background:#ff77aa}
+@keyframes bloom{to{opacity:1;transform:scale(1.1)}}
+.note{position:absolute;inset:10px;background:white;border-radius:10px;padding:14px;font-size:14px;display:none;}
+.envelope.open .note{display:block}
+.tulip.big{bottom:20%;}
+.introText{margin-top:12px;font-family:'Great Vibes',cursive;font-size:2rem}
+.envelope.big{width:320px;height:200px;background:#ff77aa;color:white;font-size:16px}
+.envelope.big:before{border-left:160px solid transparent;border-right:160px solid transparent;border-bottom:100px solid #ffc0d9}
+.note{color:#ff77aa}
+.heartTree span{position:absolute;left:50%;bottom:0;animation:growHeart 4s forwards}
+@keyframes growHeart{to{transform:translate(calc(var(--x)),calc(var(--y)));opacity:1}}
+</style>
+</head>
+<body>
+<nav>
+<a href="#home">Home</a><a href="#letter1">Letter</a><a href="#poem">Poem</a><a href="#zulu">Zulu</a><a href="#photos">Photos</a><a href="#final">Secret</a>
+</nav>
+<div class="sparkle"></div>
+<section id="home">
+<div id="introTulip" class="tulip big">
+  <div class="stem"></div>
+  <div class="petal left"></div><div class="petal right"></div><div class="petal center"></div>
+  <div class="introText">For you, Phumelele 🌷</div>
+</div>
+<div class="heartTree" id="heartTree"></div>
+<div class="envelope big" id="env" onclick="toggleNote()">
+  <div class="note" id="note">My Love,<br><br>Meeting you was not an accident — it was a blessing from the Lord. Loving you unconditionally is the easiest truth of my heart. You soothe my heart, bring me peace, and remind me that love is gentle and real.<br><br>Forever yours.</div>
+</div>
+</section>
+<section id="letter1"><div class="type">My Dearest Phumelele Mdlalose,
+
+Happy Valentine’s Day, my love.
+
+I have thought about how to start the letter times. I wonder how to put into words what the heart feels each day. I wonder how to explain that loving you does not feel like an act. Loving you feels like a part of who I'm.
+
+When you came into my life I felt a shift. The world felt softer. Laughter came easier. The quiet moments felt full. You did not just come into my life. You brought light. Suddenly everything made sense in a way everything never had before.
+
+Phumelele brings me the peace, in a world. Phumelele brings the smile that shows up in my thoughts when my day feels heavy. Phumelele brings the calm that settles me. Phumelele brings the joy that lifts me. Phumelele brings the love that reminds me I am home when I am far, from Phumelele.
+
+I love the way you laugh because the laugh does not ask permission and does not try to be small. I love the way you talk because the talk carries warmth and meaning in the words. I love the way you exist because the being is true and real.
+
+Loving you has taught me what unconditional love means. Unconditional love means choosing you every day not because unconditional love's easy. Because unconditional love is right. Unconditional love means standing with you in the joy in the silence in the uncertainty and, in the growth. Unconditional love means seeing you your strength, your softness, your dreams—and loving every part, without hesitation.
+
+You are strong. Your strong ways inspire me. You are gentle. Your gentle ways heal me. You are playful. Your playful ways remind me not to take life. You make love feel like the place and the adventure, at the time.
+
+Sometimes I look at you. I wonder how I got lucky. I think about how the universe trusted me with a person, as you. The thought crosses my mind times. I promise myself to love you. I promise myself to choose you. I promise myself to protect what we have with everything, in me.
+
+I write this letter I celebrate this Valentine’s Day I feel this moment as a picture of what you mean to me. No words, no pages no big gestures can ever hold the depth of my love for you.
+
+I think if love had a language Phumelele love would speak your name.
+I think love could have a heartbeat. Love would match the heartbeat you have.
+If forever had a face the face of forever would look like you.
+
+Happy Valentine’s Day, my heart, my joy, my always.
+
+Forever choosing you.
+Forever loving you.
+
+Yours, completely and endlessly,
+Lwazi Heinrich Ndlovu 💖</div></section>
+<section id="poem"><div class="type">My Beloved Phumelele Mdlalose,
+
+If love were a poem,
+The attempt to describe you would stumble.
+If beauty had a voice
+I hear the whisper. The whisper whispers my name before every sunrise.
+
+Your beauty melts my heart,
+The cause makes the thing fall over you again and again—
+not clumsily, but willingly,
+like a leaf surrendering to gravity,
+I see the moon give in to the pull of the sea.
+
+Every time I look at you I feel the rush.
+I fall in love with a language. I love the language.
+Sometimes it is quiet and gentle,
+sometimes it is loud and uncontrollable,
+but it is always honest.
+
+You are my favorite thought,
+my gentle distraction,
+my beautiful constant.
+
+you are not just beautiful to the eyes
+you are beautiful to the soul.
+Your presence makes me feel softer.
+I notice laughter stitches joy into my days. Laughter makes the day brighter.
+Your love wraps my heart. I feel your love. Your love does not let go. Your love stays with me.
+and teaches it how to beat more gently.
+
+I love you. My love does not ask for the perfection.
+I love you with patience. My love, for you is patient.
+The people who choose understanding the people who choose understanding.
+I notice the people that choose you—again and again.
+even on the days when love is quiet
+and not dressed in fireworks.
+
+May my love be the place
+Your heart feels safe there.
+I find a place where the dreams feel encouraged.
+Where the soul knows
+We cherish the thing deeply and endlessly. The thing is important.
+
+Forever yours,
+Lwazi Heinrich Ndlovu ❤️</div></section>
+<section id="zulu"><div class="type">Phumelele Mdlalose,
+
+Ubuhle bakho bungumoya othambile,
+ongithinta enhliziyweni ungibuyise kuwe
+njalo, futhi njalo.
+
+Uma ngikubuka, inhliziyo yami iyancibilika,
+iwe kuwe futhi,
+njengesikhotha esiwela olwandle
+ngokuthula nangothando.
+
+Uthando lwami kuwe alunamibandela,
+alunazibopho zokwesaba,
+luyisifungo sokuhlala,
+ngisho noma izinsuku zithule.
+
+Uyikhaya lami lapho umhlaba ungikhathaza,
+uyisibani sami ebumnyameni,
+uyisizathu sokuthi ngikholwe
+ekutheni uthando lweqiniso lukhona.
+
+Ngiyakuthanda ngendlela engadingi amagama,
+ngendlela inhliziyo ekhuluma ngayo yodwa.
+Ngiyakuthanda ekuseni, emini, nasebusuku,
+ngoba wena ungumthandazo wami ongapheli.
+
+Igama lakho ngilithwala ngenhlonipho,
+ngoba ligcwele umlando, amandla nobuhle.
+Uma ngithi Phumelele,
+inhliziyo yami iyavuma.
+
+Ngiyakhetha wena namuhla,
+ kusasa,
+ nakuwo wonke amathuba empilo.</div></section>
+<section id="photos"><div class="slideshow"><img class="active" src="strategy.img.jpeg"><img src="subjecta.img.jpeg"><img src="002.jpeg"></div><button class="btn" onclick="next()">Next</button></section>
+<section id="final"><h1>My Secret 💖</h1><p>You are my forever.</p><audio id="bgm" autoplay loop muted><source src="ngiyafela.mp3.mpeg" type="audio/mpeg"></audio></section>
+<script>
+// try unmute after first interaction
+const bgm=document.getElementById('bgm');
+window.addEventListener('click',()=>{bgm.muted=false;bgm.play();},{once:true});
+
+// sparkles create
+const sp=document.querySelector('.sparkle');for(let i=0;i<24;i++){const s=document.createElement('span');s.textContent='✨';s.style.left=Math.random()*100+'%';s.style.animationDelay=Math.random()*8+'s';sp.appendChild(s)}
+function toggleNote(){document.getElementById('env').classList.toggle('open')}
+// heart tree
+function makeTree(){const ht=document.getElementById('heartTree');for(let i=0;i<30;i++){const h=document.createElement('span');h.textContent='💖';h.style.setProperty('--x',`${(Math.random()*200-100)}px`);h.style.setProperty('--y',`${-Math.random()*200}px`);ht.appendChild(h)} }
+makeTree();
+// hearts ring
+const env=document.getElementById('env');
+setInterval(()=>{for(let i=0;i<12;i++){const h=document.createElement('div');h.className='heart';h.textContent='💖';const a=i*(Math.PI*2/12);h.style.setProperty('--x',Math.cos(a)*120+'px');h.style.setProperty('--y',Math.sin(a)*120+'px');env.appendChild(h);setTimeout(()=>h.remove(),2800)}},3500);
+// slideshow
+let i=0;function next(){const imgs=document.querySelectorAll('.slideshow img');imgs[i].classList.remove('active');i=(i+1)%imgs.length;imgs[i].classList.add('active')}
+</script>
+</body>
+</html>
